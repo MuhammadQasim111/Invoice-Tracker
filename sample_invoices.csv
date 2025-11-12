@@ -1,0 +1,6 @@
+Invoice_No,Client,Amount,Due_Date,Paid_Date,Client_Email
+INV-1001,ABC Ltd,8000,2025-09-30,,abc@example.com
+INV-1002,XYZ Co,5600,2025-08-15,2025-08-30,xyz@example.com
+INV-1003,Delta Inc,4500,2025-07-20,,delta@example.com
+INV-1004,ABC Ltd,6000,2025-10-15,,abc@example.com
+INV-1005,XYZ Co,7000,2025-09-01,2025-09-10,xyz@example.com
